@@ -1,42 +1,104 @@
 <body> 
-	<h2>Amie Kotlin ToolChain</h2>
-	<p>Makes deploying local modles easier</p>	
-	<p>Current coverage score: xx%</p>	
-	<p>Current supported models: xx</p>
-	<p>install:</p>
-	<p>curl -sSf https://raw.githubusercontent.com/samging/AmieCli/refs/heads/main/amie/install.sh| bash</p>
-	<div>
+	<link rel="stylesheet" type="text/css" href="styles/style.css">
+	<div class="hero-style">
+		<br>
+		<h1>Amie Kotlin ToolChain</h1>
+		<br>
+		<h3>install:</h3>
+		<p class="curl-install">
+				<span id="curl-install" class="curl-install">curl -sSf https://raw.githubusercontent.com/samging/AmieCli/refs/heads/main/amie/install.sh | bash
+			</span>
+			<button id="copyButton" onclick="copyText()">❐</button>
+		</p>
+		<br>
+		<div class="along-container-start">
+			<p>Makes deploying local modles easier</p>	
+			<p>Test Coverage score estima: 40%</p>	
+			<p>Current ToolChain model compatibility estima: 500</p>
+			<p class="flex-center platforms-container">Built on top of platforms: <img class="platform-icons-bigger" src="resources/logo/hf-logo.svg"></p>
+		</div>
+		<br>	
+	</div>
+	
+	<div class="install-style">
+		<br>
 		<h3>Supported platforms</h3>
-		<ul>
-			<li>MacOs 64-bit</li>	
-			<li>Windows 64-bit</li>	
-			<li>Linux 64-bit</li>	
-		</ul>
-		<button>Compatibility problems</button>
+		<div class="along-container-start">
+			<ul>
+				<li class="flex-center">MacOs 64-bit <img class="platform-icons" src="resources/platform-icons/apple.svg"></img></li>	
+				<li class="flex-center">Windows 64-bit <img class="platform-icons" src="resources/platform-icons/windows.svg"></img></li>	
+				<li class="flex-center">Linux 64-bit <img class="platform-icons" src="resources/platform-icons/linux.svg"></img></li>	
+				<li class="flex-center">Java Virtual machines 64-bit <img class="platform-icons" src="resources/platform-icons/java.svg"></img></li>	
+			</ul>
+		</div>
+		<p class="exclusion small-br">ToolChain doesn't support 32bit or older systems</p>
+		<p class="flex-center">
+			Search or Report any additional installation issues:	
+			<a href="https://github.com/samging/AmieCli/issues?q=state%3Aopen%20label%3Abug">
+				<button class="flex-center">Problems <img class="platform-icons" src="resources/platform-icons/redirect.svg"></img></button>
+			</a>
+		</p>	
+		<p>Or visit Issues and set label:bug</p>
+		<br>
 	</div>
-	<div>
-		<h3>Documentation</h3>	
-		<a href="https://samging.github.io/AmieCli/">
-			<button>Visit Documentation</button>
+	
+	<div class="documentation-style">
+		<br>	
+		<h3>Documentation Page</h3>	
+		<a class="flex-center" href="https://samging.github.io/AmieCli/">
+			<button class="flex-center">Redirect <img class="platform-icons" src="resources/platform-icons/redirect.svg"></img></button>
 		</a>
+		<p></p>
+		<br>
 	</div>
-	<div>
+	
+	<div class="contribution-style">
+		<br>	
 		<h3>Contribution</h3>	
 		<p>Amie Toolchain is free distribute and modify, licensed under GPL.</p>	
 		<p>Contribute by:</p>	
+		<div class="along-container-start">
 		<ul>
 			<li>Introducing new ideas (try to ship with tests)</li>	
 			<li>Writing uncovered Unit tests for existing codebase</li>
 			<li>Fixing GitHub Issues page:</li>
-			<a href="https://samging.github.io/AmieCli/issues">
-				<button>Visit Documentation</button>
+			<a class="flex-center" href="https://github.com/samging/AmieCli/issues">
+				<button class="flex-center">Issues <img class="platform-icons" src="resources/platform-icons/redirect.svg"></img></button>
 			</a>
 		</ul>
+		</div>
+		<p></p>
+		<br>
 	</div>
-	<div>
-		<p>Actively maintaining any issues or bugs, code smells, duplicates, dead codes or architecturalr problems.</p>
-		<p>Reach out: Create dummy-repository and link it, with your conflicts or ideas.</p>
-		<p>Push it to: git push origin -u https://github.com/samging/AmieCli/tree/technicals</p>
-		<p>Branchc /technicals has disabled all checks for deployment testing</p>
+	
+	<div class="reachout-style">
+		<br>	
+		<h3>Reach out:</h3>
+		<div class="along-container-start">
+		<ul>
+			<li>Create dummy-repository and link it, with your conflicts or ideas.</li>
+			<li>Push it to: git push origin -u https://github.com/samging/AmieCli/tree/technicals</li>
+			<li>Branchc /technicals has disabled all checks for deployment testing</li>
+		</ul>
+		</div>
+		<p class="exclusion">Actively maintaining any issues or bugs, code smells, duplicates, dead codes or architecturalr problems.</p>
+		<br>
 	</div>
+
 </body>
+<script>
+async function copyText() {
+const text = document.getElementById("curl-install").innerText;
+let copyButton = document.getElementById("copyButton");
+
+console.log(text)
+try {
+    await navigator.clipboard.writeText(text);
+	copyButton.innerHTML = "⧉"
+	console.log("X")
+	setTimeout(() => copyButton.innerHTML = "❐", 500)
+  } catch (err) {
+    console.error("Failed to copy: ", err);
+  }
+}
+</script>

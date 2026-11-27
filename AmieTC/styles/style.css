@@ -1,0 +1,145 @@
+:root {
+    --background-color: #343434;
+    --font-color: #F6F4F4;
+    --box-colors: black;
+    --exclusion-color: #F6304977;
+}
+
+@font-face {
+    font-family: Gotham;
+    src: url("/Users/samuel/GitHubRepository/Website/AmieTC/styles/metropolis/fonts/ttf/Metropolis-Regular.ttf");
+}
+@font-face {
+    font-family: GothamBold;
+    src: url(/Users/samuel/GitHubRepository/Website/AmieTC/styles/metropolis/fonts/ttf/Metropolis-Bold.ttf);
+}
+
+body {
+    background-color: var(--background-color);
+    margin: 0em;
+}
+
+ul,h1,h2,h3 {
+    color: var(--font-color);
+    margin-block-start: 0em;
+    margin-block-end: 0em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+}
+
+p {
+    color: var(--font-color);
+    display: block;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    margin-block-start: 0.5em;
+    margin-block-end: 0em;
+    unicode-bidi: isolate;
+}
+
+li {
+    color: var(--font-color);
+    display: block;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    margin-block-start: 0.2em;
+    margin-block-end: 0em;
+    unicode-bidi: isolate;
+}
+
+br { 
+    margin: 1em;
+}
+
+h1,h2,h3,h4 {
+    font-family: GothamBold;
+}
+
+div {
+    margin: 0;
+}
+
+button {
+    background-color: black;
+    color: var(--font-color);
+    font-family: GothamBold;
+    margin: 0; 
+    border: 0em;
+    cursor: pointer;
+}
+.along-container-start{
+    text-align: left;
+    width: fit-content;
+    margin: auto;
+}
+.flex-center {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center; /* keeps the whole row centered */
+}
+
+.platforms-container {
+    background-color: var(--box-colors);
+}
+
+.platform-icons-bigger{
+    height: 2.2em;
+    width: auto;
+}
+.small-br { margin-top: 12em;}
+.exclusion {
+    background-color: var(--exclusion-color);
+    width: 50em; 
+    margin: 0 auto;
+}
+.curl-install {
+    background-color: var(--box-colors);
+    text-align: center; 
+    margin: 0 auto;
+    overflow-wrap: anywhere;
+    font-size: small;
+    width: 50em;
+}
+.hero-style {
+    text-align: center;
+    align-items: center;
+    background-color: var(--background-color);
+    font-family: Gotham;
+    
+}
+.platform-icons {
+    height: 1.2em;
+    width: auto;
+}
+.install-style {
+    text-align: center;
+    align-items: center;
+    background-color: var(--background-color);    
+    list-style-position: inside;
+    font-family: Gotham;
+}
+
+.documentation-style {
+    text-align: center;
+    align-items: center;
+    background-color: var(--background-color);
+    font-family: Gotham;
+}
+
+.contribution-style {
+    text-align: center;
+    align-items: center;
+    background-color: var(--background-color);
+    list-style-position: inside;
+    font-family: Gotham;
+}
+
+.reachout-style {
+    text-align: center;
+    align-items: center;
+    background-color: var(--background-color);
+    font-family: Gotham;
+    list-style-position: inside;
+}
