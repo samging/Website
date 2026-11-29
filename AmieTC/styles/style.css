@@ -6,14 +6,14 @@
     --platform-color: #000000;
     --install-box: #00000099;
 }
+@font-face {
+    font-family: 'Gotham';
+    src: url("metropolis/fonts/ttf/Metropolis-Regular.ttf") format("truetype");
+}
 
 @font-face {
-    font-family: Gotham;
-    src: url("/Users/samuel/GitHubRepository/Website/AmieTC/styles/metropolis/fonts/ttf/Metropolis-Regular.ttf");
-}
-@font-face {
-    font-family: GothamBold;
-    src: url(/Users/samuel/GitHubRepository/Website/AmieTC/styles/metropolis/fonts/ttf/Metropolis-Bold.ttf);
+    font-family: 'GothamBold';
+    src: url("metropolis/fonts/ttf/Metropolis-Bold.ttf") format("truetype");
 }
 
 body {
