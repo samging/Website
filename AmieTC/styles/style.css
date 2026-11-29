@@ -1,8 +1,10 @@
 :root {
-    --background-color: #343434;
-    --font-color: #F6F4F4;
+    --background-color: #F3F6F4;
+    --font-color: black;
     --box-colors: black;
-    --exclusion-color: #F6304977;
+    --exclusion-color: #000000;
+    --platform-color: #000000;
+    --install-box: #00000099;
 }
 
 @font-face {
@@ -18,7 +20,9 @@ body {
     background-color: var(--background-color);
     margin: 0em;
 }
-
+h1 {
+    font-size: 72px
+}
 ul,h1,h2,h3 {
     color: var(--font-color);
     margin-block-start: 0em;
@@ -43,9 +47,26 @@ li {
     display: block;
     margin-inline-start: 0px;
     margin-inline-end: 0px;
-    margin-block-start: 0.2em;
+    /*margin-block-start: 0.2em;*/
     margin-block-end: 0em;
     unicode-bidi: isolate;
+}
+
+a li ul button {
+  text-decoration: none !important;
+  color: inherit !important;
+}
+
+.navigationbar{
+    justify-content: center; 
+    list-style: none; 
+    align-items: center;
+    text-align: center;
+    display: flex; 
+    margin: auto;
+    background-color: #000000;
+    font-size: large;
+    height: 40px;
 }
 
 br { 
@@ -61,27 +82,40 @@ div {
 }
 
 button {
-    background-color: black;
-    color: var(--font-color);
+    background-color: var(--font-color);
+    color: var(--background-color);
     font-family: GothamBold;
     margin: 0; 
     border: 0em;
     cursor: pointer;
 }
+button:hover{
+    background-color: var(--background-color);
+    transition: 0.5s; 
+    color: var(--platform-color);
+    border: 1px solid white;
+}
 .along-container-start{
     text-align: left;
+    padding-top: 0.5em;
     width: fit-content;
     margin: auto;
 }
+
 .flex-center {
     display: flex;
     align-items: center;
     text-align: center;
-    justify-content: center; /* keeps the whole row centered */
+    justify-content: center; 
 }
-
+.flex-center-left {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: left; 
+}
 .platforms-container {
-    background-color: var(--box-colors);
+    background-color: var(--platform-color);
 }
 
 .platform-icons-bigger{
@@ -91,21 +125,35 @@ button {
 .small-br { margin-top: 12em;}
 .exclusion {
     background-color: var(--exclusion-color);
-    width: 50em; 
+    width: 45em; 
     margin: 0 auto;
 }
 .curl-install {
-    background-color: var(--box-colors);
+    /*background-color: var(--background-color);*/
     text-align: center; 
+    color: var(--background-color);
     margin: 0 auto;
     overflow-wrap: anywhere;
     font-size: small;
     width: 50em;
 }
+.inner-hero-padding{
+    margin: 0.2em; 
+    background-color: var(--background-color);
+    border-radius: 4;
+    border-bottom: 1px solid ; 
+    border-color: var(--font-color);
+    padding: 1em;
+}
+.visibility-animation {
+    transform: translateY(0px); 
+	transition: opacity 1.3s ease, transform 1.3s ease, visibility 1.3s;
+}
 .hero-style {
     text-align: center;
     align-items: center;
-    background-color: var(--background-color);
+    /*background-color: var(--background-color);*/
+    background-color: transparent;
     font-family: Gotham;
     
 }
@@ -124,14 +172,17 @@ button {
 .documentation-style {
     text-align: center;
     align-items: center;
-    background-color: var(--background-color);
+    /*background-color: var(--background-color);*/
+    background-color: transparent;
     font-family: Gotham;
 }
 
 .contribution-style {
     text-align: center;
     align-items: center;
-    background-color: var(--background-color);
+    /*background-color: var(--background-color);*/
+
+    background-color: transparent;
     list-style-position: inside;
     font-family: Gotham;
 }
@@ -143,3 +194,40 @@ button {
     font-family: Gotham;
     list-style-position: inside;
 }
+
+.install-box {
+    background-color: var(--install-box);
+    width: 45em;
+    padding: 0.4em; 
+    margin:auto;    
+}
+.rounded-corners {
+    border-radius: 12px;
+}
+.under-label{
+    width: 45em;
+    margin: auto;
+    text-align: left;
+}
+
+.exception-color{
+    color: var(--background-color);
+}
+
+.back-hero-image{
+  background-image: url("../resources/bgmg3.png");
+  background-size: cover;       /* Fills the area without stretching */
+  background-position: center;  /* Keeps the center of the image visible */
+  background-repeat: no-repeat;
+  padding-bottom: 20em;
+  padding-top: 20em;
+}
+
+.copy-button {
+    background-color: transparent;
+}
+.navbar-top {
+    background-color: black; 
+    margin: 0px;
+}
+.center-navbar {}
